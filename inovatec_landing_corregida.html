@@ -1,0 +1,125 @@
+index.html
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inovatec | Tecnología y Electrónica</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#071121;color:#fff}
+header{position:sticky;top:0;z-index:20;background:#071121;display:flex;justify-content:space-between;align-items:center;padding:20px 32px;border-bottom:1px solid #172338}
+.logo{font-size:32px;font-weight:800}.logo span{color:#29a9e8}
+.menu-btn{font-size:42px;font-weight:700;line-height:1;background:none;border:0;color:#fff;cursor:pointer}
+.menu-panel{display:none;position:absolute;right:25px;top:75px;background:#151f30;border-radius:15px;padding:10px;box-shadow:0 8px 30px #0008}
+.menu-panel.show{display:block}
+.menu-panel a{display:block;color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:17px}
+.menu-panel a:hover{background:#243149}
+main{max-width:900px;margin:auto;padding:45px 32px 70px}
+section{padding-top:35px;margin-bottom:40px}
+.hero{min-height:55vh;display:flex;flex-direction:column;justify-content:center}
+.tag{color:#29a9e8;font-weight:700;letter-spacing:.5px}
+h1{font-size:48px;line-height:1.05;margin:18px 0}
+h2{font-size:34px;margin:20px 0}
+p{font-size:20px;line-height:1.55;color:#c8d0dc}
+.btn{display:inline-block;background:#25d366;color:#06121f;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:12px;margin:10px 8px 0 0}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:25px}
+.card{background:#151f30;border-radius:18px;padding:24px}
+.card h3{font-size:23px;margin:0 0 8px}
+.contact-box{background:#fff;color:#111;border-radius:28px;padding:32px;margin-top:30px}
+input,textarea{width:100%;padding:18px;margin:10px 0;border:1px solid #d5dbe3;border-radius:14px;font-size:17px}
+textarea{min-height:130px;resize:vertical}
+button.send{border:0;background:#25d366;padding:16px 25px;border-radius:12px;font-weight:700;font-size:17px;cursor:pointer}
+footer{text-align:center;padding:30px;color:#9da8b8;border-top:1px solid #172338}
+@media(max-width:600px){main{padding:25px 32px 60px}.cards{grid-template-columns:1fr}h1{font-size:43px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Inova<span>tec</span></div>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menú">⋮</button>
+  <nav id="menu" class="menu-panel">
+    <a href="#inicio" onclick="closeMenu()">Inicio</a>
+    <a href="#servicios" onclick="closeMenu()">Servicios</a>
+    <a href="#productos" onclick="closeMenu()">Productos</a>
+    <a href="#nosotros" onclick="closeMenu()">Nosotros</a>
+    <a href="#contacto" onclick="closeMenu()">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="tag">TECNOLOGÍA • ELECTRÓNICA • INNOVACIÓN</div>
+  <h1>Soluciones tecnológicas para tu día a día.</h1>
+  <p>Conoce nuestros servicios, productos y soluciones en tecnología y electrónica.</p>
+  <div>
+    <a class="btn" href="https://wa.me/51922270737?text=Hola%20Inovatec%2C%20quisiera%20hacer%20una%20consulta." target="_blank">💬 WhatsApp / Consulta</a>
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <p>Encuentra soluciones para tus equipos y necesidades tecnológicas.</p>
+  <div class="cards">
+    <div class="card"><h3>🔧 Mantenimiento</h3><p>Revisión y mantenimiento de equipos electrónicos y tecnológicos.</p></div>
+    <div class="card"><h3>💻 Soporte tecnológico</h3><p>Ayuda para resolver problemas de computadoras y otros equipos.</p></div>
+    <div class="card"><h3>⚡ Electrónica</h3><p>Soluciones y proyectos relacionados con electrónica.</p></div>
+    <div class="card"><h3>📱 Reparación</h3><p>Orientación para la reparación y cuidado de tus dispositivos.</p></div>
+  </div>
+</section>
+
+<section id="productos">
+  <h2>Productos</h2>
+  <p>Conoce productos y accesorios tecnológicos pensados para tus necesidades.</p>
+  <div class="cards">
+    <div class="card"><h3>🎧 Accesorios</h3><p>Accesorios para celulares, computadoras y otros dispositivos.</p></div>
+    <div class="card"><h3>🔌 Electrónica</h3><p>Componentes y artículos para proyectos electrónicos.</p></div>
+  </div>
+</section>
+
+<section id="nosotros">
+  <h2>Nosotros</h2>
+  <p>En Inovatec buscamos acercar la tecnología y la electrónica de una manera sencilla, práctica y útil.</p>
+  <p>Nuestro objetivo es brindar soluciones y orientación para que puedas aprovechar mejor tus equipos.</p>
+</section>
+
+<section id="contacto">
+  <h2>¿Tienes alguna consulta?</h2>
+  <p>Escríbenos para conocer nuestros servicios, productos o recibir información.</p>
+  <div class="cards">
+    <div class="card">📱 <strong>WhatsApp: 922 270 737</strong></div>
+    <div class="card">📧 <strong>Email: contacto@inovatec.com</strong></div>
+    <div class="card">📍 <strong>Arequipa, Perú</strong></div>
+  </div>
+
+  <div class="contact-box">
+    <input id="nombre" type="text" placeholder="Tu nombre">
+    <input id="correo" type="email" placeholder="Tu correo">
+    <textarea id="mensaje" placeholder="¿En qué podemos ayudarte?"></textarea>
+    <button class="send" onclick="enviarWhatsApp()">Enviar consulta</button>
+  </div>
+
+  <a class="btn" href="https://wa.me/51922270737?text=Hola%20Inovatec%2C%20quiero%20hacer%20una%20consulta." target="_blank">📱 Contactar por WhatsApp</a>
+</section>
+</main>
+
+<footer>© 2026 Inovatec — Tecnología y Electrónica</footer>
+
+<script>
+function toggleMenu(){document.getElementById('menu').classList.toggle('show')}
+function closeMenu(){document.getElementById('menu').classList.remove('show')}
+document.addEventListener('click',function(e){
+  const menu=document.getElementById('menu');
+  const btn=document.querySelector('.menu-btn');
+  if(!menu.contains(e.target)&&!btn.contains(e.target)) menu.classList.remove('show');
+});
+function enviarWhatsApp(){
+  const nombre=document.getElementById('nombre').value.trim();
+  const correo=document.getElementById('correo').value.trim();
+  const mensaje=document.getElementById('mensaje').value.trim();
+  const texto=`Hola Inovatec.%0A%0ANombre: ${encodeURIComponent(nombre)}%0ACorreo: ${encodeURIComponent(correo)}%0AConsulta: ${encodeURIComponent(mensaje)}`;
+  window.open('https://wa.me/51922270737?text='+texto,'_blank');
+}
+</script>
+</body>
+</html>
